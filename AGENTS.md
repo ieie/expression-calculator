@@ -14,6 +14,7 @@ A modern frontend calculator application built with **TypeScript**, **React**, a
 ## Project Structure
 
 ```text
+├── .agents/                  # Project-scoped agent configuration and skills
 ├── .mise.toml                # mise tool manager and workflow task config
 ├── .gitignore                # Git ignore rules for node_modules, dist, etc.
 ├── AGENTS.md                 # Agent instructions and architectural guide
@@ -83,6 +84,7 @@ npm run build
 ## Agent Guidelines & Conventions
 
 - **Tool Management**: Always use `mise` or ensure commands run in the pinned Node.js environment.
+- **Agent Artifacts & Scoping**: Project-scoped agent-related configuration, workflows, and skills are located under `.agents/`.
 - **Frontend First**: Implement all new features using TypeScript and React.
 - **AST Logic Porting**: When converting calculator logic from Java to TypeScript, maintain type safety, clean separation of concerns, and exhaustive handling of operations with discriminated unions.
 - **Spec-Driven Development**: Use OpenSpec (`openspec new change <name>` or `/openspec-propose`) to plan and execute milestones.
