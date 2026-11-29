@@ -29,12 +29,7 @@ A modern frontend calculator application built with **TypeScript**, **React**, a
 └── src/
     ├── App.tsx               # Root application component
     ├── App.test.ts           # Smoke and regression tests
-    ├── main.tsx              # DOM mounting entry point
-    └── main/java/calculator/ # Legacy Java AST reference code (to be ported to TS)
-        ├── Calculator.java
-        ├── Node.java
-        ├── Leaf.java
-        └── Operation.java
+    └── main.tsx              # DOM mounting entry point
 ```
 
 ---
