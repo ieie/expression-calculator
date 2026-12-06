@@ -21,6 +21,6 @@ Porting the Java expression-tree and fluent-builder implementation into strict T
 
 ## Impact
 
-- **New Frontend Files**: Introduces Vite + TypeScript scaffold, `calculator-engine.ts`, `calculator-ui.ts`, responsive semantic UI components, and Vitest test suites.
-- **Legacy Java Code**: Existing Java classes in `src/main/java/calculator` remain intact as reference architecture during the frontend porting phase.
-- **Dependencies**: Adds Vite, Vitest, TypeScript, and testing utilities.
+- **New Frontend Files**: Adds `calculator-engine.ts`, `calculator-ui.ts`, responsive semantic UI components, stylesheets, and Vitest test suites on top of the Vite + React + TypeScript scaffold from `setup-frontend-environment`.
+- **Legacy Java Code**: Original Java/Groovy prototype files were removed in commit `5d1c0ac` (preserved in Git history); requirements and design are self-contained in this change's specs and design artifacts.
+- **Dependencies**: Uses the existing Vite, React 19, Vitest (`happy-dom`), and TypeScript toolchain; may add React Testing Library if needed for component interaction tests.

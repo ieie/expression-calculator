@@ -2,7 +2,7 @@
 
 ## Context
 
-The existing Java calculator (`Calculator.java`, `Node.java`, `Leaf.java`, `Operation.java`) implements a mutable, object-oriented AST with late runtime exceptions. This design ports the AST evaluation concept into an immutable, type-safe TypeScript architecture and builds an accessible, reactive frontend interface on top of it.
+The original Java prototype (`Calculator.java`, `Node.java`, `Leaf.java`, `Operation.java`, removed from the working tree in `5d1c0ac`) implemented a mutable, object-oriented AST with late runtime exceptions. This design adapts that AST evaluation concept into an immutable, type-safe TypeScript architecture and builds an accessible, reactive frontend interface on top of it.
 
 ## Goals / Non-Goals
 
