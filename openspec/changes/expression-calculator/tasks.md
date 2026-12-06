@@ -13,8 +13,8 @@
 
 ## 3. UI Controller & State Machine
 
-- [ ] 3.1 Write unit tests for `UiCalculatorController` covering multi-digit entry, decimal point constraints, backspace, trailing operator replacement, clear reset, and error recovery in `calculator-ui.test.ts`. Verify tests fail initially.
-- [ ] 3.2 Implement pure state machine (`idle | ready | error`) with exhaustive action dispatch and IEEE-754 precision formatting (`toPrecision(12)`) in `calculator-ui.ts`. Verify all controller tests pass.
+- [x] 3.1 Write unit tests for `UiCalculatorController` covering multi-digit entry, decimal point constraints, backspace, trailing operator replacement, clear reset, and error recovery in `calculator-ui.test.ts`. Verify tests fail initially.
+- [x] 3.2 Implement pure state machine (`idle | ready | error`) with exhaustive action dispatch and IEEE-754 precision formatting (`toPrecision(12)`) in `calculator-ui.ts`. Verify all controller tests pass.
 
 ## 4. Accessible UI & Responsive Layout
 
