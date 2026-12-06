@@ -2,8 +2,8 @@
 
 ## 1. Project & Strict Type Scaffolding
 
-- [ ] 1.1 Verify prerequisite frontend environment from `setup-frontend-environment` (Vite, TypeScript `strict: true`, Vitest) is active. Verify `npm run build` and `npm test` execute cleanly.
-- [ ] 1.2 Define domain types (`OperatorSign`, `LeafNode`, `OperationNode`, `ExprNode`) and UI state machine types (`CalculatorUiState`, `CalculatorAction`) in TypeScript. Verify compilation with `npx tsc --noEmit`.
+- [x] 1.1 Verify prerequisite frontend environment from `setup-frontend-environment` (Vite, TypeScript `strict: true`, Vitest) is active. Verify `npm run build` and `npm test` execute cleanly.
+- [x] 1.2 Define domain types (`OperatorSign`, `LeafNode`, `OperationNode`, `ExprNode`) and UI state machine types (`CalculatorUiState`, `CalculatorAction`) in TypeScript. Verify compilation with `npx tsc --noEmit`.
 
 ## 2. Expression Engine Implementation (TDD)
 
