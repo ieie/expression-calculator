@@ -7,9 +7,9 @@
 
 ## 2. Expression Engine Implementation (TDD)
 
-- [ ] 2.1 Write unit tests for leaf evaluation, binary operators (`+`, `-`, `*`, `/`), nested expression trees, incomplete operand errors, and division-by-zero domain errors in `calculator-engine.test.ts`. Verify tests fail initially.
-- [ ] 2.2 Implement `evaluateExpr` with exhaustive `never` checks and immutable `ExpressionBuilder` (`empty`, `withLeaf`, `withOperator`, `clone`, `evaluate`) in `calculator-engine.ts`. Verify all engine unit tests pass.
-- [ ] 2.3 Refactor tree construction helpers and operand attachment logic to maintain strict immutability and SRP boundaries.
+- [x] 2.1 Write unit tests for leaf evaluation, binary operators (`+`, `-`, `*`, `/`), nested expression trees, incomplete operand errors, and division-by-zero domain errors in `calculator-engine.test.ts`. Verify tests fail initially.
+- [x] 2.2 Implement `evaluateExpr` with exhaustive `never` checks and immutable `ExpressionBuilder` (`empty`, `withLeaf`, `withOperator`, `clone`, `evaluate`) in `calculator-engine.ts`. Verify all engine unit tests pass.
+- [x] 2.3 Refactor tree construction helpers and operand attachment logic to maintain strict immutability and SRP boundaries.
 
 ## 3. UI Controller & State Machine
 
