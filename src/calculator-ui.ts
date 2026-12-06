@@ -312,3 +312,41 @@ export class UiCalculatorController {
     return this.state;
   }
 }
+
+const DIGIT_KEYS = new Set<string>([
+  '0',
+  '1',
+  '2',
+  '3',
+  '4',
+  '5',
+  '6',
+  '7',
+  '8',
+  '9',
+]);
+
+export function mapKeyToCalculatorAction(key: string): CalculatorAction | null {
+  if (DIGIT_KEYS.has(key)) {
+    return { type: 'DIGIT', digit: key as Digit };
+  }
+  switch (key) {
+    case '.':
+      return { type: 'DECIMAL' };
+    case '+':
+    case '-':
+    case '*':
+    case '/':
+      return { type: 'OPERATOR', operator: key };
+    case 'Enter':
+    case '=':
+      return { type: 'EQUALS' };
+    case 'Backspace':
+      return { type: 'BACKSPACE' };
+    case 'Escape':
+      return { type: 'CLEAR' };
+    default:
+      return null;
+  }
+}
+

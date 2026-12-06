@@ -18,10 +18,10 @@
 
 ## 4. Accessible UI & Responsive Layout
 
-- [ ] 4.1 Build accessible keypad and display components using semantic `<button type="button">` and `<output>` elements, equipped with `aria-live="polite"` and `role="alert"` regions. Verify component renders.
-- [ ] 4.2 Implement keyboard event listeners providing full parity with mouse/pointer controls (`0-9`, `.`, `+`, `-`, `*`, `/`, `Enter`, `=`, `Backspace`, `Escape`). Verify keyboard interaction tests pass.
-- [ ] 4.3 Style the calculator using modern CSS `@layer` cascade rules and `@container` queries for responsive layout across container widths without layout shifts.
+- [x] 4.1 Build accessible keypad and display components using semantic `<button type="button">` and `<output>` elements, equipped with `aria-live="polite"` and `role="alert"` regions. Verify component renders.
+- [x] 4.2 Implement keyboard event listeners providing full parity with mouse/pointer controls (`0-9`, `.`, `+`, `-`, `*`, `/`, `Enter`, `=`, `Backspace`, `Escape`). Verify keyboard interaction tests pass.
+- [x] 4.3 Style the calculator using modern CSS `@layer` cascade rules and `@container` queries for responsive layout across container widths without layout shifts.
 
 ## 5. Integration & Verification
 
-- [ ] 5.1 Run full test suite and type checker (`vitest run`, `tsc --noEmit`) to confirm all spec scenarios and edge cases pass with zero errors.
+- [x] 5.1 Run full test suite and type checker (`vitest run`, `tsc --noEmit`) to confirm all spec scenarios and edge cases pass with zero errors.

@@ -1,8 +1,12 @@
+import { Calculator } from './components/Calculator';
+
 export function App() {
   return (
-    <main>
-      <h1>Expression Tree Calculator</h1>
-      <p>Frontend environment initialized.</p>
+    <main className="app-shell">
+      <header className="app-header">
+        <h1 className="app-title">Expression Calculator</h1>
+      </header>
+      <Calculator />
     </main>
   );
 }
